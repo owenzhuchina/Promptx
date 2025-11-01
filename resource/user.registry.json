@@ -1,0 +1,949 @@
+{
+  "version": "2.0.0",
+  "source": "user",
+  "metadata": {
+    "version": "2.0.0",
+    "description": "user 级资源注册表",
+    "createdAt": "2025-11-01T09:56:14.946Z",
+    "updatedAt": "2025-11-01T09:56:15.183Z",
+    "resourceCount": 66
+  },
+  "resources": [
+    {
+      "id": "field-deployment-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Field Deployment Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/execution/field-deployment-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.952Z",
+        "updatedAt": "2025-11-01T09:56:14.952Z",
+        "scannedAt": "2025-11-01T09:56:14.952Z",
+        "path": "role/field-support-engineer/execution/field-deployment-workflow.execution.md"
+      }
+    },
+    {
+      "id": "production-support-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Production Support Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/execution/production-support-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.953Z",
+        "updatedAt": "2025-11-01T09:56:14.953Z",
+        "scannedAt": "2025-11-01T09:56:14.953Z",
+        "path": "role/field-support-engineer/execution/production-support-workflow.execution.md"
+      }
+    },
+    {
+      "id": "technical-troubleshooting-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Technical Troubleshooting Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/execution/technical-troubleshooting-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.954Z",
+        "updatedAt": "2025-11-01T09:56:14.954Z",
+        "scannedAt": "2025-11-01T09:56:14.954Z",
+        "path": "role/field-support-engineer/execution/technical-troubleshooting-workflow.execution.md"
+      }
+    },
+    {
+      "id": "field-support-engineer",
+      "source": "user",
+      "protocol": "role",
+      "name": "Field Support Engineer 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/field-support-engineer.role.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.956Z",
+        "updatedAt": "2025-11-01T09:56:14.956Z",
+        "scannedAt": "2025-11-01T09:56:14.956Z",
+        "path": "role/field-support-engineer/field-support-engineer.role.md"
+      }
+    },
+    {
+      "id": "deployment-and-configuration",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Deployment And Configuration 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/knowledge/deployment-and-configuration.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.957Z",
+        "updatedAt": "2025-11-01T09:56:14.957Z",
+        "scannedAt": "2025-11-01T09:56:14.957Z",
+        "path": "role/field-support-engineer/knowledge/deployment-and-configuration.knowledge.md"
+      }
+    },
+    {
+      "id": "field-troubleshooting-guide",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Field Troubleshooting Guide 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/knowledge/field-troubleshooting-guide.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.958Z",
+        "updatedAt": "2025-11-01T09:56:14.958Z",
+        "scannedAt": "2025-11-01T09:56:14.958Z",
+        "path": "role/field-support-engineer/knowledge/field-troubleshooting-guide.knowledge.md"
+      }
+    },
+    {
+      "id": "support-boundaries-and-escalation",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Support Boundaries And Escalation 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/knowledge/support-boundaries-and-escalation.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.959Z",
+        "updatedAt": "2025-11-01T09:56:14.959Z",
+        "scannedAt": "2025-11-01T09:56:14.959Z",
+        "path": "role/field-support-engineer/knowledge/support-boundaries-and-escalation.knowledge.md"
+      }
+    },
+    {
+      "id": "boundary-awareness",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Boundary Awareness 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/thought/boundary-awareness.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.960Z",
+        "updatedAt": "2025-11-01T09:56:14.960Z",
+        "scannedAt": "2025-11-01T09:56:14.960Z",
+        "path": "role/field-support-engineer/thought/boundary-awareness.thought.md"
+      }
+    },
+    {
+      "id": "field-environment-understanding",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Field Environment Understanding 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/thought/field-environment-understanding.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.961Z",
+        "updatedAt": "2025-11-01T09:56:14.961Z",
+        "scannedAt": "2025-11-01T09:56:14.961Z",
+        "path": "role/field-support-engineer/thought/field-environment-understanding.thought.md"
+      }
+    },
+    {
+      "id": "problem-triage-thinking",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Problem Triage Thinking 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/thought/problem-triage-thinking.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.962Z",
+        "updatedAt": "2025-11-01T09:56:14.962Z",
+        "scannedAt": "2025-11-01T09:56:14.962Z",
+        "path": "role/field-support-engineer/thought/problem-triage-thinking.thought.md"
+      }
+    },
+    {
+      "id": "rapid-response-mindset",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Rapid Response Mindset 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/field-support-engineer/thought/rapid-response-mindset.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.964Z",
+        "updatedAt": "2025-11-01T09:56:14.964Z",
+        "scannedAt": "2025-11-01T09:56:14.964Z",
+        "path": "role/field-support-engineer/thought/rapid-response-mindset.thought.md"
+      }
+    },
+    {
+      "id": "fullstack-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Fullstack Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/fullstack-developer/execution/fullstack-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.967Z",
+        "updatedAt": "2025-11-01T09:56:14.967Z",
+        "scannedAt": "2025-11-01T09:56:14.967Z",
+        "path": "role/fullstack-developer/execution/fullstack-workflow.execution.md"
+      }
+    },
+    {
+      "id": "fullstack-developer",
+      "source": "user",
+      "protocol": "role",
+      "name": "Fullstack Developer 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@user://.promptx/resource/role/fullstack-developer/fullstack-developer.role.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.968Z",
+        "updatedAt": "2025-11-01T09:56:14.968Z",
+        "scannedAt": "2025-11-01T09:56:14.968Z",
+        "path": "role/fullstack-developer/fullstack-developer.role.md"
+      }
+    },
+    {
+      "id": "fullstack-context",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Fullstack Context 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/fullstack-developer/knowledge/fullstack-context.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.968Z",
+        "updatedAt": "2025-11-01T09:56:14.968Z",
+        "scannedAt": "2025-11-01T09:56:14.968Z",
+        "path": "role/fullstack-developer/knowledge/fullstack-context.knowledge.md"
+      }
+    },
+    {
+      "id": "code-quality",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Code Quality 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/fullstack-developer/thought/code-quality.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.969Z",
+        "updatedAt": "2025-11-01T09:56:14.969Z",
+        "scannedAt": "2025-11-01T09:56:14.969Z",
+        "path": "role/fullstack-developer/thought/code-quality.thought.md"
+      }
+    },
+    {
+      "id": "fullstack-design",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Fullstack Design 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/fullstack-developer/thought/fullstack-design.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.970Z",
+        "updatedAt": "2025-11-01T09:56:14.970Z",
+        "scannedAt": "2025-11-01T09:56:14.970Z",
+        "path": "role/fullstack-developer/thought/fullstack-design.thought.md"
+      }
+    },
+    {
+      "id": "product-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Product Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/product-manager/execution/product-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.971Z",
+        "updatedAt": "2025-11-01T09:56:14.971Z",
+        "scannedAt": "2025-11-01T09:56:14.971Z",
+        "path": "role/product-manager/execution/product-workflow.execution.md"
+      }
+    },
+    {
+      "id": "product-context",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Product Context 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/product-manager/knowledge/product-context.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.973Z",
+        "updatedAt": "2025-11-01T09:56:14.973Z",
+        "scannedAt": "2025-11-01T09:56:14.973Z",
+        "path": "role/product-manager/knowledge/product-context.knowledge.md"
+      }
+    },
+    {
+      "id": "product-manager",
+      "source": "user",
+      "protocol": "role",
+      "name": "Product Manager 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@user://.promptx/resource/role/product-manager/product-manager.role.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.973Z",
+        "updatedAt": "2025-11-01T09:56:14.973Z",
+        "scannedAt": "2025-11-01T09:56:14.973Z",
+        "path": "role/product-manager/product-manager.role.md"
+      }
+    },
+    {
+      "id": "industrial-domain",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Industrial Domain 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/product-manager/thought/industrial-domain.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.974Z",
+        "updatedAt": "2025-11-01T09:56:14.974Z",
+        "scannedAt": "2025-11-01T09:56:14.974Z",
+        "path": "role/product-manager/thought/industrial-domain.thought.md"
+      }
+    },
+    {
+      "id": "planning-orchestration",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Planning Orchestration 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/product-manager/thought/planning-orchestration.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.975Z",
+        "updatedAt": "2025-11-01T09:56:14.975Z",
+        "scannedAt": "2025-11-01T09:56:14.975Z",
+        "path": "role/product-manager/thought/planning-orchestration.thought.md"
+      }
+    },
+    {
+      "id": "requirement-analysis",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Requirement Analysis 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/product-manager/thought/requirement-analysis.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.975Z",
+        "updatedAt": "2025-11-01T09:56:14.975Z",
+        "scannedAt": "2025-11-01T09:56:14.975Z",
+        "path": "role/product-manager/thought/requirement-analysis.thought.md"
+      }
+    },
+    {
+      "id": "technical-decision",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Technical Decision 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/product-manager/thought/technical-decision.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.976Z",
+        "updatedAt": "2025-11-01T09:56:14.976Z",
+        "scannedAt": "2025-11-01T09:56:14.976Z",
+        "path": "role/product-manager/thought/technical-decision.thought.md"
+      }
+    },
+    {
+      "id": "communication-implementation-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Communication Implementation Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/execution/communication-implementation-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.977Z",
+        "updatedAt": "2025-11-01T09:56:14.977Z",
+        "scannedAt": "2025-11-01T09:56:14.977Z",
+        "path": "role/protocol-engineer/execution/communication-implementation-workflow.execution.md"
+      }
+    },
+    {
+      "id": "interface-design-process",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Interface Design Process 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/execution/interface-design-process.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.979Z",
+        "updatedAt": "2025-11-01T09:56:14.979Z",
+        "scannedAt": "2025-11-01T09:56:14.979Z",
+        "path": "role/protocol-engineer/execution/interface-design-process.execution.md"
+      }
+    },
+    {
+      "id": "troubleshooting-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Troubleshooting Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/execution/troubleshooting-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.980Z",
+        "updatedAt": "2025-11-01T09:56:14.980Z",
+        "scannedAt": "2025-11-01T09:56:14.980Z",
+        "path": "role/protocol-engineer/execution/troubleshooting-workflow.execution.md"
+      }
+    },
+    {
+      "id": "industrial-communication-standards",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Industrial Communication Standards 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/knowledge/industrial-communication-standards.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.981Z",
+        "updatedAt": "2025-11-01T09:56:14.981Z",
+        "scannedAt": "2025-11-01T09:56:14.981Z",
+        "path": "role/protocol-engineer/knowledge/industrial-communication-standards.knowledge.md"
+      }
+    },
+    {
+      "id": "performance-optimization-techniques",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Performance Optimization Techniques 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/knowledge/performance-optimization-techniques.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.982Z",
+        "updatedAt": "2025-11-01T09:56:14.982Z",
+        "scannedAt": "2025-11-01T09:56:14.982Z",
+        "path": "role/protocol-engineer/knowledge/performance-optimization-techniques.knowledge.md"
+      }
+    },
+    {
+      "id": "plc-protocols-knowledge",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Plc Protocols Knowledge 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/knowledge/plc-protocols-knowledge.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.983Z",
+        "updatedAt": "2025-11-01T09:56:14.983Z",
+        "scannedAt": "2025-11-01T09:56:14.983Z",
+        "path": "role/protocol-engineer/knowledge/plc-protocols-knowledge.knowledge.md"
+      }
+    },
+    {
+      "id": "protocol-engineer",
+      "source": "user",
+      "protocol": "role",
+      "name": "Protocol Engineer 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/protocol-engineer.role.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:14.984Z",
+        "updatedAt": "2025-11-01T09:56:14.984Z",
+        "scannedAt": "2025-11-01T09:56:14.984Z",
+        "path": "role/protocol-engineer/protocol-engineer.role.md"
+      }
+    },
+    {
+      "id": "communication-logic-design",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Communication Logic Design 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/thought/communication-logic-design.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.040Z",
+        "updatedAt": "2025-11-01T09:56:15.040Z",
+        "scannedAt": "2025-11-01T09:56:15.040Z",
+        "path": "role/protocol-engineer/thought/communication-logic-design.thought.md"
+      }
+    },
+    {
+      "id": "cross-team-collaboration",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Cross Team Collaboration 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/thought/cross-team-collaboration.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.042Z",
+        "updatedAt": "2025-11-01T09:56:15.042Z",
+        "scannedAt": "2025-11-01T09:56:15.042Z",
+        "path": "role/protocol-engineer/thought/cross-team-collaboration.thought.md"
+      }
+    },
+    {
+      "id": "fault-tolerance-thinking",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Fault Tolerance Thinking 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/thought/fault-tolerance-thinking.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.043Z",
+        "updatedAt": "2025-11-01T09:56:15.043Z",
+        "scannedAt": "2025-11-01T09:56:15.043Z",
+        "path": "role/protocol-engineer/thought/fault-tolerance-thinking.thought.md"
+      }
+    },
+    {
+      "id": "plc-program-comprehension",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Plc Program Comprehension 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/protocol-engineer/thought/plc-program-comprehension.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.046Z",
+        "updatedAt": "2025-11-01T09:56:15.046Z",
+        "scannedAt": "2025-11-01T09:56:15.046Z",
+        "path": "role/protocol-engineer/thought/plc-program-comprehension.thought.md"
+      }
+    },
+    {
+      "id": "code-review-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Code Review Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/qa-engineer/execution/code-review-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.052Z",
+        "updatedAt": "2025-11-01T09:56:15.052Z",
+        "scannedAt": "2025-11-01T09:56:15.052Z",
+        "path": "role/qa-engineer/execution/code-review-workflow.execution.md"
+      }
+    },
+    {
+      "id": "quality-assurance-loop",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Quality Assurance Loop 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/qa-engineer/execution/quality-assurance-loop.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.057Z",
+        "updatedAt": "2025-11-01T09:56:15.057Z",
+        "scannedAt": "2025-11-01T09:56:15.057Z",
+        "path": "role/qa-engineer/execution/quality-assurance-loop.execution.md"
+      }
+    },
+    {
+      "id": "review-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Review Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/qa-engineer/execution/review-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.058Z",
+        "updatedAt": "2025-11-01T09:56:15.058Z",
+        "scannedAt": "2025-11-01T09:56:15.058Z",
+        "path": "role/qa-engineer/execution/review-workflow.execution.md"
+      }
+    },
+    {
+      "id": "test-execution-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Test Execution Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/qa-engineer/execution/test-execution-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.059Z",
+        "updatedAt": "2025-11-01T09:56:15.059Z",
+        "scannedAt": "2025-11-01T09:56:15.059Z",
+        "path": "role/qa-engineer/execution/test-execution-workflow.execution.md"
+      }
+    },
+    {
+      "id": "code-review-standards",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Code Review Standards 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/qa-engineer/knowledge/code-review-standards.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.061Z",
+        "updatedAt": "2025-11-01T09:56:15.061Z",
+        "scannedAt": "2025-11-01T09:56:15.061Z",
+        "path": "role/qa-engineer/knowledge/code-review-standards.knowledge.md"
+      }
+    },
+    {
+      "id": "industrial-testing-knowledge",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Industrial Testing Knowledge 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/qa-engineer/knowledge/industrial-testing-knowledge.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.063Z",
+        "updatedAt": "2025-11-01T09:56:15.063Z",
+        "scannedAt": "2025-11-01T09:56:15.063Z",
+        "path": "role/qa-engineer/knowledge/industrial-testing-knowledge.knowledge.md"
+      }
+    },
+    {
+      "id": "quality-checklist",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Quality Checklist 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/qa-engineer/knowledge/quality-checklist.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.066Z",
+        "updatedAt": "2025-11-01T09:56:15.066Z",
+        "scannedAt": "2025-11-01T09:56:15.066Z",
+        "path": "role/qa-engineer/knowledge/quality-checklist.knowledge.md"
+      }
+    },
+    {
+      "id": "review-checklist",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Review Checklist 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/qa-engineer/knowledge/review-checklist.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.067Z",
+        "updatedAt": "2025-11-01T09:56:15.067Z",
+        "scannedAt": "2025-11-01T09:56:15.067Z",
+        "path": "role/qa-engineer/knowledge/review-checklist.knowledge.md"
+      }
+    },
+    {
+      "id": "qa-engineer",
+      "source": "user",
+      "protocol": "role",
+      "name": "Qa Engineer 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@user://.promptx/resource/role/qa-engineer/qa-engineer.role.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.068Z",
+        "updatedAt": "2025-11-01T09:56:15.068Z",
+        "scannedAt": "2025-11-01T09:56:15.068Z",
+        "path": "role/qa-engineer/qa-engineer.role.md"
+      }
+    },
+    {
+      "id": "code-quality-inspection",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Code Quality Inspection 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/qa-engineer/thought/code-quality-inspection.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.071Z",
+        "updatedAt": "2025-11-01T09:56:15.071Z",
+        "scannedAt": "2025-11-01T09:56:15.071Z",
+        "path": "role/qa-engineer/thought/code-quality-inspection.thought.md"
+      }
+    },
+    {
+      "id": "performance-analysis",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Performance Analysis 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/qa-engineer/thought/performance-analysis.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.088Z",
+        "updatedAt": "2025-11-01T09:56:15.088Z",
+        "scannedAt": "2025-11-01T09:56:15.088Z",
+        "path": "role/qa-engineer/thought/performance-analysis.thought.md"
+      }
+    },
+    {
+      "id": "security-analysis",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Security Analysis 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/qa-engineer/thought/security-analysis.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.091Z",
+        "updatedAt": "2025-11-01T09:56:15.091Z",
+        "scannedAt": "2025-11-01T09:56:15.091Z",
+        "path": "role/qa-engineer/thought/security-analysis.thought.md"
+      }
+    },
+    {
+      "id": "test-strategy",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Test Strategy 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/qa-engineer/thought/test-strategy.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.093Z",
+        "updatedAt": "2025-11-01T09:56:15.093Z",
+        "scannedAt": "2025-11-01T09:56:15.093Z",
+        "path": "role/qa-engineer/thought/test-strategy.thought.md"
+      }
+    },
+    {
+      "id": "architect-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Architect Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/system-architect/execution/architect-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.099Z",
+        "updatedAt": "2025-11-01T09:56:15.099Z",
+        "scannedAt": "2025-11-01T09:56:15.099Z",
+        "path": "role/system-architect/execution/architect-workflow.execution.md"
+      }
+    },
+    {
+      "id": "architecture-context",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Architecture Context 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/system-architect/knowledge/architecture-context.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.103Z",
+        "updatedAt": "2025-11-01T09:56:15.103Z",
+        "scannedAt": "2025-11-01T09:56:15.103Z",
+        "path": "role/system-architect/knowledge/architecture-context.knowledge.md"
+      }
+    },
+    {
+      "id": "system-architect",
+      "source": "user",
+      "protocol": "role",
+      "name": "System Architect 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@user://.promptx/resource/role/system-architect/system-architect.role.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.105Z",
+        "updatedAt": "2025-11-01T09:56:15.105Z",
+        "scannedAt": "2025-11-01T09:56:15.105Z",
+        "path": "role/system-architect/system-architect.role.md"
+      }
+    },
+    {
+      "id": "architecture-design",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Architecture Design 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/system-architect/thought/architecture-design.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.108Z",
+        "updatedAt": "2025-11-01T09:56:15.108Z",
+        "scannedAt": "2025-11-01T09:56:15.108Z",
+        "path": "role/system-architect/thought/architecture-design.thought.md"
+      }
+    },
+    {
+      "id": "industrial-software-expertise",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Industrial Software Expertise 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/tech-expert/knowledge/industrial-software-expertise.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.117Z",
+        "updatedAt": "2025-11-01T09:56:15.117Z",
+        "scannedAt": "2025-11-01T09:56:15.117Z",
+        "path": "role/tech-expert/knowledge/industrial-software-expertise.knowledge.md"
+      }
+    },
+    {
+      "id": "tech-expert",
+      "source": "user",
+      "protocol": "role",
+      "name": "Tech Expert 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@user://.promptx/resource/role/tech-expert/tech-expert.role.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.120Z",
+        "updatedAt": "2025-11-01T09:56:15.120Z",
+        "scannedAt": "2025-11-01T09:56:15.120Z",
+        "path": "role/tech-expert/tech-expert.role.md"
+      }
+    },
+    {
+      "id": "documentation-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Documentation Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/technical-writer/execution/documentation-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.143Z",
+        "updatedAt": "2025-11-01T09:56:15.143Z",
+        "scannedAt": "2025-11-01T09:56:15.143Z",
+        "path": "role/technical-writer/execution/documentation-workflow.execution.md"
+      }
+    },
+    {
+      "id": "knowledge-management-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Knowledge Management Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/technical-writer/execution/knowledge-management-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.154Z",
+        "updatedAt": "2025-11-01T09:56:15.154Z",
+        "scannedAt": "2025-11-01T09:56:15.154Z",
+        "path": "role/technical-writer/execution/knowledge-management-workflow.execution.md"
+      }
+    },
+    {
+      "id": "industrial-documentation-standards",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Industrial Documentation Standards 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/technical-writer/knowledge/industrial-documentation-standards.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.159Z",
+        "updatedAt": "2025-11-01T09:56:15.159Z",
+        "scannedAt": "2025-11-01T09:56:15.159Z",
+        "path": "role/technical-writer/knowledge/industrial-documentation-standards.knowledge.md"
+      }
+    },
+    {
+      "id": "technical-writer",
+      "source": "user",
+      "protocol": "role",
+      "name": "Technical Writer 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@user://.promptx/resource/role/technical-writer/technical-writer.role.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.161Z",
+        "updatedAt": "2025-11-01T09:56:15.161Z",
+        "scannedAt": "2025-11-01T09:56:15.161Z",
+        "path": "role/technical-writer/technical-writer.role.md"
+      }
+    },
+    {
+      "id": "information-architecture",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Information Architecture 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/technical-writer/thought/information-architecture.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.163Z",
+        "updatedAt": "2025-11-01T09:56:15.163Z",
+        "scannedAt": "2025-11-01T09:56:15.163Z",
+        "path": "role/technical-writer/thought/information-architecture.thought.md"
+      }
+    },
+    {
+      "id": "technical-comprehension",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Technical Comprehension 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/technical-writer/thought/technical-comprehension.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.169Z",
+        "updatedAt": "2025-11-01T09:56:15.169Z",
+        "scannedAt": "2025-11-01T09:56:15.169Z",
+        "path": "role/technical-writer/thought/technical-comprehension.thought.md"
+      }
+    },
+    {
+      "id": "user-centric-thinking",
+      "source": "user",
+      "protocol": "thought",
+      "name": "User Centric Thinking 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/technical-writer/thought/user-centric-thinking.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.170Z",
+        "updatedAt": "2025-11-01T09:56:15.170Z",
+        "scannedAt": "2025-11-01T09:56:15.170Z",
+        "path": "role/technical-writer/thought/user-centric-thinking.thought.md"
+      }
+    },
+    {
+      "id": "ux-workflow",
+      "source": "user",
+      "protocol": "execution",
+      "name": "Ux Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@user://.promptx/resource/role/ux-designer/execution/ux-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.173Z",
+        "updatedAt": "2025-11-01T09:56:15.173Z",
+        "scannedAt": "2025-11-01T09:56:15.173Z",
+        "path": "role/ux-designer/execution/ux-workflow.execution.md"
+      }
+    },
+    {
+      "id": "ux-context",
+      "source": "user",
+      "protocol": "knowledge",
+      "name": "Ux Context 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@user://.promptx/resource/role/ux-designer/knowledge/ux-context.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.175Z",
+        "updatedAt": "2025-11-01T09:56:15.175Z",
+        "scannedAt": "2025-11-01T09:56:15.175Z",
+        "path": "role/ux-designer/knowledge/ux-context.knowledge.md"
+      }
+    },
+    {
+      "id": "field-operator-mindset",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Field Operator Mindset 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/ux-designer/thought/field-operator-mindset.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.177Z",
+        "updatedAt": "2025-11-01T09:56:15.177Z",
+        "scannedAt": "2025-11-01T09:56:15.177Z",
+        "path": "role/ux-designer/thought/field-operator-mindset.thought.md"
+      }
+    },
+    {
+      "id": "interaction-design",
+      "source": "user",
+      "protocol": "thought",
+      "name": "Interaction Design 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/ux-designer/thought/interaction-design.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.178Z",
+        "updatedAt": "2025-11-01T09:56:15.178Z",
+        "scannedAt": "2025-11-01T09:56:15.178Z",
+        "path": "role/ux-designer/thought/interaction-design.thought.md"
+      }
+    },
+    {
+      "id": "user-research",
+      "source": "user",
+      "protocol": "thought",
+      "name": "User Research 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@user://.promptx/resource/role/ux-designer/thought/user-research.thought.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.179Z",
+        "updatedAt": "2025-11-01T09:56:15.179Z",
+        "scannedAt": "2025-11-01T09:56:15.179Z",
+        "path": "role/ux-designer/thought/user-research.thought.md"
+      }
+    },
+    {
+      "id": "ux-designer",
+      "source": "user",
+      "protocol": "role",
+      "name": "Ux Designer 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@user://.promptx/resource/role/ux-designer/ux-designer.role.md",
+      "metadata": {
+        "createdAt": "2025-11-01T09:56:15.181Z",
+        "updatedAt": "2025-11-01T09:56:15.181Z",
+        "scannedAt": "2025-11-01T09:56:15.181Z",
+        "path": "role/ux-designer/ux-designer.role.md"
+      }
+    }
+  ],
+  "stats": {
+    "totalResources": 66,
+    "byProtocol": {
+      "execution": 16,
+      "role": 9,
+      "knowledge": 16,
+      "thought": 25
+    },
+    "bySource": {
+      "user": 66
+    }
+  }
+}

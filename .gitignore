@@ -1,0 +1,8 @@
+# Desktop folder
+desktop/
+
+# Logs folder
+logs/
+
+# Log files
+*.log
